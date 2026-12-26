@@ -209,18 +209,6 @@ nav{background:var(--black);color:#fff;border-bottom:3px solid var(--gold)}
 .older-head p{color:var(--muted);margin:8px 0 0;max-width:680px}
 
 /* Film tournament tabs */
-.tab-list{display:flex;flex-wrap:wrap;gap:6px;margin:34px 0 0;border-bottom:3px solid var(--gold)}
-.tab-list-older{margin-top:20px}
-.tab-btn{appearance:none;border:1px solid var(--line);border-bottom:0;background:var(--surface);color:var(--ink);font-family:"Barlow Condensed","Barlow",sans-serif;font-size:18px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:11px 16px 9px;border-radius:10px 10px 0 0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:48px}
-.tab-btn:hover{background:var(--surface2)}
-.tab-btn .tab-rec{font-family:"Barlow",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.04em;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 9px;text-transform:none}
-.tab-btn[aria-selected="true"]{background:var(--gold);color:#171200;border-color:var(--gold)}
-.tab-btn[aria-selected="true"] .tab-rec{background:rgba(255,255,255,.55);border-color:transparent;color:#171200}
-.tab-btn[aria-selected="true"]:hover{background:var(--gold)}
-.film-panel[hidden]{display:none !important}
-.tourney.film-panel{margin-top:22px}
-.playlist-card.film-panel{margin-top:22px}
-@media(max-width:600px){.tab-btn{font-size:16px;padding:10px 12px 8px;flex:1 1 auto;justify-content:center}}
 
 /* Stats (Home, past seasons) */
 .stats-sec{background:var(--black);color:var(--on-dark)}
@@ -618,15 +606,6 @@ footer p{margin:6px 0 0;max-width:460px}
 .if-pstats b{font-weight:800}
 .if-details{border:1px solid var(--line);border-radius:12px;padding:4px 14px 14px;background:var(--surface)}
 .if-details summary{font-weight:800;cursor:pointer;padding:12px 0 8px;min-height:44px}
-.if-formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(max-width:480px){.if-formgrid{grid-template-columns:1fr}.if-endgrid{grid-template-columns:1fr 1fr}}
-.if-formgrid .full{grid-column:1/-1}
-.if-gamebar[hidden]{display:none !important}
-.if-gamebar{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(240px,420px) minmax(0,1fr);gap:16px;align-items:start}
-@media(max-width:820px){.if-gamebar{grid-template-columns:1fr}}
-.if-gamebar h2{font-size:24px;font-weight:700}
-.if-gamebar p{color:var(--muted);font-size:14.5px;margin:5px 0 0}
-.if-gamebar .if-field label{font-size:13px}
 .if-library-head{margin:44px 0 4px}
 .if-library-head h2{font-size:clamp(30px,4.5vw,42px);font-weight:700}
 .if-library-head p{color:var(--muted);max-width:720px;margin:9px 0 0}
@@ -658,13 +637,6 @@ footer p{margin:6px 0 0;max-width:460px}
 .if-view-toggle{border-radius:8px;padding:2px}
 .if-view-toggle button{font-size:12.5px;padding:6px 10px;min-height:32px}
 .if-top-btn{padding:7px 11px;font-size:13px;min-height:38px;border-radius:8px}
-.if-game-switch{display:flex;align-items:center;gap:5px;flex:1 1 300px;max-width:760px;min-width:min(300px,100%)}
-.if-game-switch label{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
-.if-game-switch select{flex:1;min-width:0;min-height:38px;padding:7px 8px;font:inherit;font-size:13px;font-weight:700;color:var(--ink);background:var(--card);border:2px solid #3A3A3E;border-radius:8px}
-.if-game-switch select:focus{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:1px}
-.if-game-nav{appearance:none;border:1px solid #3A3A3E;background:#17171A;color:#EDEBE2;border-radius:8px;width:36px;min-height:38px;padding:0;font:inherit;font-size:18px;font-weight:800;cursor:pointer;flex:none}
-.if-game-nav:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
-.if-game-nav:disabled{opacity:.35;cursor:not-allowed}
 .if-grid{grid-template-columns:minmax(0,1fr) 356px}
 .if-studio.theater .if-grid{grid-template-columns:minmax(0,1fr) 364px}
 @media(max-width:1080px){.if-grid,.if-studio.theater .if-grid{grid-template-columns:1fr}}
@@ -762,7 +734,6 @@ footer p{margin:6px 0 0;max-width:460px}
 .if-pstats span{padding:2px 6px;font-size:11.5px;border-radius:6px}
 .if-empty{font-size:12.5px;padding:11px;border-radius:10px}
 @media(max-width:640px){
-  .if-game-switch{flex:1 1 100%}
   .if-setup-state strong{font-size:20px}
   .if-top-title h2{white-space:normal}
   .if-score .num{font-size:34px}
@@ -832,8 +803,6 @@ button.if-aname:hover{background:var(--gold-soft)}
   .if-top-controls .if-name-input{flex:1 1 0;width:0}
   .if-view-toggle{flex:1 1 0}
   .if-view-toggle button{min-width:0}
-  .if-game-switch{flex:1 1 100%;max-width:100%;min-width:0}
-  .if-game-switch select{flex:1 1 0;width:0;min-width:0}
   .if-score-meta{max-width:100%}
   .if-setup-state{max-width:100%}
 }
@@ -845,9 +814,6 @@ button.if-aname:hover{background:var(--gold-soft)}
   .if-top-controls .if-name-input{width:auto;min-width:0}
   .if-view-toggle{min-width:0}
   .if-view-toggle button{min-width:0;padding:6px 4px}
-  .if-game-switch{display:grid;grid-template-columns:auto 36px minmax(0,1fr) 36px auto;width:100%;max-width:100%;min-width:0}
-  .if-game-switch select{width:auto;min-width:0}
-  #if-add-game-top{padding:7px 8px}
 }
 
 /* Watch / Track split */
@@ -872,7 +838,6 @@ button.if-aname:hover{background:var(--gold-soft)}
    the main box and scrolls away — never sticky. The main box header
    holds only the score and the film time. */
 .if-controlbar{position:static;display:flex;flex-direction:column;gap:8px;background:var(--black);color:#fff;border:1px solid #26262B;border-radius:16px;padding:10px 12px;margin-bottom:12px}
-.if-controlbar .if-game-switch{flex:1 1 auto;max-width:none;width:100%}
 .if-scorebar{justify-content:space-between}
 .if-film-time{font-size:13px;padding:7px 13px}
 .if-film-time b{font-variant-numeric:tabular-nums}
@@ -884,8 +849,73 @@ button.if-aname:hover{background:var(--gold-soft)}
 @media(max-width:760px){
   .if-controlbar .if-top-title{flex:1 1 100%}
   .if-controlbar .if-top-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);width:100%}
-  .if-controlbar .if-game-switch{display:flex;flex-wrap:wrap;width:100%}
-  .if-controlbar .if-game-switch select{flex:1 1 150px;width:auto;min-width:0}
+}
+
+/* ===== Game log picker ===== */
+.if-game-actions{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.if-picker-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px}
+.if-picker-controls .if-field{flex:1 1 240px}
+.if-picker-filter{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:4px}
+.if-picker-filter button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:800;font-size:14px;border-radius:7px;padding:8px 13px;cursor:pointer;min-height:40px}
+.if-picker-filter button[aria-pressed="true"]{background:var(--gold);color:#171200}
+.if-library-head .if-filter-count{margin-top:10px}
+.game.loadable{cursor:pointer;border-radius:10px;padding-left:10px;padding-right:10px}
+.game.loadable:hover{background:var(--surface)}
+.game.current{background:var(--gold-soft);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.film-act{flex-wrap:wrap;justify-content:flex-end}
+.tracked-badge{font-weight:800;font-size:12.5px;letter-spacing:.03em;border-radius:999px;padding:6px 11px;white-space:nowrap;border:1.5px solid var(--line);color:var(--muted)}
+.tracked-badge.is-tracked{background:var(--black);border-color:var(--black);color:var(--gold)}
+.current-badge{font-weight:800;font-size:12.5px;border-radius:999px;padding:6px 11px;white-space:nowrap;background:var(--gold);color:#171200}
+.if-extra-head{margin:22px 0 2px}
+.if-extra-head h3{font-size:24px}
+.if-extra-head p{color:var(--muted);font-size:14px;margin:3px 0 0}
+@media(max-width:600px){.film-act{margin-left:0;justify-content:flex-start}.if-picker-filter{width:100%}.if-picker-filter button{flex:1}}
+
+/* ===== All Stats / Points review (below the main box) ===== */
+.if-top-btn.review{border-color:var(--gold);color:var(--gold)}
+.if-top-btn.review[aria-pressed="true"]{background:var(--gold);color:#171200}
+.if-review{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.if-review[hidden]{display:none !important}
+.if-review-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+.if-review-head h3{font-size:26px;margin:0}
+.if-review-head p{color:var(--muted);font-size:14px;margin:3px 0 0;max-width:720px}
+.if-review .if-status{margin-top:12px}
+.if-allstats{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.if-allstats th,.if-allstats td{padding:8px 7px;border-bottom:1px solid var(--line);text-align:center;font-size:14px;white-space:nowrap}
+.if-allstats th{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.if-allstats th:first-child,.if-allstats td:first-child{text-align:left;font-weight:800;white-space:normal}
+.if-allstats td.plus{font-weight:800;color:var(--gold-strong)}
+.if-point-list{display:grid;gap:10px}
+.if-point-card{border:1px solid var(--line);border-radius:13px;padding:13px 14px;background:var(--surface)}
+.if-point-card.live{border-color:var(--gold)}
+.if-point-top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.if-point-top h4{font-size:19px;margin:0}
+.if-point-badge{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--card)}
+.if-point-badge.swarm{background:var(--gold);border-color:var(--gold);color:#171200}
+.if-point-badge.live{border-color:var(--gold);color:var(--gold-strong)}
+.if-point-score{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:700}
+.if-point-meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13.5px;color:var(--muted)}
+.if-point-meta b{color:var(--ink)}
+.if-point-line{margin:8px 0 0;font-size:14px}
+.if-point-line span{color:var(--muted);font-weight:700}
+.if-point-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+.if-point-actions .if-btn{min-height:44px;padding:9px 14px;font-size:14px}
+.if-btn.remove{color:#B3261E;border-color:#B3261E}
+.if-btn.remove:hover:not(:disabled){background:#B3261E;color:#fff}
+@media (prefers-color-scheme: dark){.if-btn.remove{color:#F3A3A3;border-color:#F3A3A3}.if-btn.remove:hover:not(:disabled){background:#F3A3A3;color:#2A0A08}}
+.if-confirm{margin-top:11px;border:1.5px solid #B3261E;border-radius:11px;padding:11px 12px;background:var(--card)}
+.if-confirm p{margin:0 0 10px;font-size:14.5px}
+.if-confirm .if-row .if-btn{min-height:44px;padding:9px 14px;font-size:14px}
+@media(max-width:760px){
+  .if-review{padding:13px}
+  .if-allstats thead{display:none}
+  .if-allstats,.if-allstats tbody{display:block}
+  .if-allstats tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:9px;background:var(--surface)}
+  .if-allstats td{display:flex;justify-content:space-between;gap:10px;border-bottom:0;padding:4px 0;font-size:14px}
+  .if-allstats td::before{content:attr(data-label);color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+  .if-allstats td:first-child{display:block;grid-column:1/-1;font-size:17px;padding-bottom:6px}
+  .if-allstats td:first-child::before{content:none}
+  .if-point-actions .if-btn{flex:1}
 }
 </style>
 </head>
@@ -1189,9 +1219,9 @@ button.if-aname:hover{background:var(--gold-soft)}
   </div>
 </div>
 <header class="page-head film-head"><div class="wrap if-wrap">
-  <p class="kicker">Watch · Track</p>
+  <p class="kicker">Watch · Track · All Stats · Points</p>
   <h1>Interactive Film</h1>
-  <p>Watch film with notes and stats beside it — or switch to Track to log a game point by point.</p>
+  <p>Watch film with notes and stats beside it — or switch to Track to log a game point by point. All Stats shows every player&rsquo;s full line; Points lists each tracked point so a bad one can be removed and redone.</p>
 </div></header>
 
 <section class="film-section">
@@ -1215,13 +1245,10 @@ button.if-aname:hover{background:var(--gold-soft)}
           </div>
         </div>
         <div class="if-top-row">
-          <div class="if-game-switch">
-            <label for="if-game-select-top">Game</label>
-            <button type="button" class="if-game-nav" id="if-game-prev" aria-label="Previous tracked game">‹</button>
-            <select id="if-game-select-top" aria-label="Switch tracked game"></select>
-            <button type="button" class="if-game-nav" id="if-game-next" aria-label="Next tracked game">›</button>
-            <button type="button" class="if-top-btn" id="if-add-game-top">+ Add game</button>
-            <button type="button" class="if-top-btn" id="if-games-toggle" aria-expanded="false">Library</button>
+          <div class="if-game-actions">
+            <button type="button" class="if-top-btn review" id="if-games-toggle" aria-expanded="false" aria-pressed="false">Game Log — pick a game</button>
+            <button type="button" class="if-top-btn review" data-review-open="stats" aria-pressed="false">All Stats</button>
+            <button type="button" class="if-top-btn review" data-review-open="points" aria-pressed="false">Points</button>
           </div>
         </div>
       </div>
@@ -1264,7 +1291,10 @@ button.if-aname:hover{background:var(--gold-soft)}
                   <strong id="if-setup-state">Setup</strong>
                   <span id="if-setup-detail">O line receives.</span>
                 </div>
-                <button type="button" class="if-top-btn undo" id="if-undo-top" data-if-undo disabled>↩ Undo</button>
+                <span style="display:flex;gap:8px;flex-wrap:wrap">
+                  <button type="button" class="if-top-btn review" data-review-open="points" aria-pressed="false">Points</button>
+                  <button type="button" class="if-top-btn undo" id="if-undo-top" data-if-undo disabled>↩ Undo</button>
+                </span>
               </div>
               <div class="if-score-meta">
                 <span class="if-pill mode" id="if-mode-pill">Setup</span>
@@ -1436,48 +1466,44 @@ button.if-aname:hover{background:var(--gold-soft)}
         </div>
       </div>
       </div><!-- /if-mainbox -->
+
+      <!-- All Stats / Points review: opens below the box from either mode -->
+      <section class="if-review" id="if-review" hidden aria-label="All stats and tracked points">
+        <div class="if-review-head">
+          <div>
+            <h3 id="if-review-title">All Stats</h3>
+            <p id="if-review-sub"></p>
+          </div>
+          <button type="button" class="if-btn" id="if-review-close">Close</button>
+        </div>
+        <div id="if-review-body"></div>
+        <p class="if-status" id="if-review-status" role="status"></p>
+      </section>
     </div>
 
-    <div class="if-gamebar" id="if-gamebar" hidden>
-      <div>
-        <h2>Tracked game</h2>
-        <p>Pick a game that already has tracked points, notes, and stats — or add a new YouTube game. Watching from the library below loads that film into the studio.</p>
-      </div>
-      <div>
-        <div class="if-field" style="margin-bottom:10px">
-          <label for="if-game-select">Tracked games</label>
-          <select class="if-select" id="if-game-select"></select>
-        </div>
-        <details class="if-details" id="if-add-game">
-          <summary>Add a game</summary>
-          <form id="if-add-form">
-            <div class="if-formgrid">
-              <div class="if-field full"><label for="if-add-url">YouTube link</label><input class="if-input" id="if-add-url" type="url" inputmode="url" placeholder="https://www.youtube.com/watch?v=…" required></div>
-              <div class="if-field"><label for="if-add-opp">Opponent</label><input class="if-input" id="if-add-opp" type="text" placeholder="e.g. Louisville" required></div>
-              <div class="if-field"><label for="if-add-tourney">Tournament</label><input class="if-input" id="if-add-tourney" type="text" placeholder="e.g. Munkey Business"></div>
-              <div class="if-field"><label for="if-add-date">Date</label><input class="if-input" id="if-add-date" type="date"></div>
-            </div>
-            <p style="margin:12px 0 0"><button type="submit" class="if-btn primary wide">Add game &amp; load film</button></p>
-          </form>
-        </details>
-      </div>
-    </div>
   </div>
   <div class="wrap" id="if-library-wrap" hidden>
     <div class="if-library-head">
-      <h2>Game Library</h2>
-      <p>Every game from the Fall 2026 game log, organized by tournament. Hit Watch on a YouTube game and it loads into the Interactive Film studio above, ready to track. Games marked &ldquo;No film yet&rdquo; fill in as film lands. Older film is at the bottom of the page.</p>
+      <h2>Pick a game</h2>
+      <p>The game log, by tournament. Tap a game with film and it loads into the studio above with its tracked stats and notes. <b>Tracked</b> means stats or notes are already saved for that game; games marked &ldquo;No film yet&rdquo; are listed for the record and fill in as film lands.</p>
+      <div class="if-picker-controls">
+        <div class="if-field">
+          <label for="if-game-search">Find a game</label>
+          <input class="if-input" id="if-game-search" type="search" placeholder="Opponent or tournament…" autocomplete="off">
+        </div>
+        <div class="if-picker-filter" role="group" aria-label="Filter games">
+          <button type="button" data-game-filter="all" aria-pressed="true">All games</button>
+          <button type="button" data-game-filter="film" aria-pressed="false">Film</button>
+          <button type="button" data-game-filter="tracked" aria-pressed="false">Tracked</button>
+        </div>
+      </div>
+      <p class="if-filter-count" id="if-game-count" role="status"></p>
+      <div id="if-extra-tracked"></div>
     </div>
 
-    <div class="tab-list" role="tablist" aria-label="Fall 2026 tournaments">
-      <button type="button" class="tab-btn" role="tab" id="film-tab-rowdys" aria-controls="film-panel-rowdys" aria-selected="true" data-tab-group="fall2026" data-target="film-panel-rowdys">Rowdy's Air Raid <span class="tab-rec">4–0</span></button>
-      <button type="button" class="tab-btn" role="tab" id="film-tab-fallbrawl" aria-controls="film-panel-fallbrawl" aria-selected="false" tabindex="-1" data-tab-group="fall2026" data-target="film-panel-fallbrawl">Fall Brawl <span class="tab-rec">X 4–3 · Y 3–4</span></button>
-      <button type="button" class="tab-btn" role="tab" id="film-tab-boogienights" aria-controls="film-panel-boogienights" aria-selected="false" tabindex="-1" data-tab-group="fall2026" data-target="film-panel-boogienights">Boogienights <span class="tab-rec">5–0</span></button>
-      <button type="button" class="tab-btn" role="tab" id="film-tab-munkey" aria-controls="film-panel-munkey" aria-selected="false" tabindex="-1" data-tab-group="fall2026" data-target="film-panel-munkey">Munkey Business <span class="tab-rec">4–1</span></button>
-    </div>
 
     <!-- Rowdy's Air Raid -->
-    <div class="tourney film-panel" id="film-panel-rowdys" role="tabpanel" aria-labelledby="film-tab-rowdys" data-panel-group="fall2026">
+    <div class="tourney film-panel" id="film-panel-rowdys">
       <div class="tourney-head"><h3>Rowdy's Air Raid</h3><span class="tmeta">Sep 26, 2026 · Wright State · 4–0 · Scores TBD</span></div>
       <div class="game"><div class="g-main"><h4>vs Xavier BLOB</h4><p>Sat Sep 26, 2026</p></div><span class="score win">W · Score TBD</span><div class="film-act"><span class="nofilm">No film yet</span></div></div>
       <div class="game"><div class="g-main"><h4>vs Wright State Alumni</h4><p>Sat Sep 26, 2026</p></div><span class="score win">W · Score TBD</span><div class="film-act"><span class="nofilm">No film yet</span></div></div>
@@ -1487,7 +1513,7 @@ button.if-aname:hover{background:var(--gold-soft)}
     </div>
 
     <!-- Fall Brawl -->
-    <div class="tourney film-panel" id="film-panel-fallbrawl" role="tabpanel" aria-labelledby="film-tab-fallbrawl" data-panel-group="fall2026" hidden>
+    <div class="tourney film-panel" id="film-panel-fallbrawl">
       <div class="tourney-head"><h3>Fall Brawl</h3><span class="tmeta">Oct 10–11, 2026 · Ohio State · X 4–3 (7th) · Y 3–4 (6th)</span><a class="reel-link" href="https://www.youtube.com/watch?v=W3joEbddbjQ" target="_blank" rel="noopener">Tournament reel ↗</a></div>
       <p style="color:var(--muted);font-size:14.5px;margin:0 4px 6px">Split by squad below — Swarm X and Swarm Y each have their own game list and film. Six games now have film on inGame — five X squad games and the Y vs Cincinnati Y semifinal — linked as &ldquo;Watch on inGame.&rdquo; The rest fill in as they land. On ScoreReport the X squad is listed as just &ldquo;Cedarville&rdquo; and the Y squad as &ldquo;Cedarville Y.&rdquo;</p>
 
@@ -1515,9 +1541,8 @@ button.if-aname:hover{background:var(--gold-soft)}
     </div>
 
     <!-- Boogienights -->
-    <div class="tourney film-panel" id="film-panel-boogienights" role="tabpanel" aria-labelledby="film-tab-boogienights" data-panel-group="fall2026" hidden>
+    <div class="tourney film-panel" id="film-panel-boogienights">
       <div class="tourney-head"><h3>Boogienights</h3><span class="tmeta">Oct 24–25, 2026 · Miami · 5–0 · Tournament win</span><a class="reel-link" href="https://www.youtube.com/watch?v=VK2EIBm3kgk" target="_blank" rel="noopener">Tournament reel ↗</a></div>
-      <p style="color:var(--muted);font-size:14.5px;margin:0 4px 6px">Per-game film is being uploaded now — every game below fills in as it lands.</p>
       <div class="game"><div class="g-main"><h4>vs Kent State</h4><p>Sat Oct 24, 2026</p></div><span class="score win">W 13–2</span><div class="film-act"><button type="button" data-play="aehzLozMpgQ" data-title="Boogienights — vs Kent State" data-meta="Boogienights (Miami) · Sat Oct 24, 2026 · W 13–2">Watch</button><a href="https://www.youtube.com/watch?v=aehzLozMpgQ" target="_blank" rel="noopener">YouTube ↗</a></div></div>
       <div class="game"><div class="g-main"><h4>vs Miami (OH)</h4><p>Sat Oct 24, 2026</p></div><span class="score win">W 13–5</span><div class="film-act"><button type="button" data-play="Uh5XrfINitk" data-title="Boogienights — vs Miami (OH)" data-meta="Boogienights (Miami) · Sat Oct 24, 2026 · W 13–5">Watch</button><a href="https://www.youtube.com/watch?v=Uh5XrfINitk" target="_blank" rel="noopener">YouTube ↗</a></div></div>
       <div class="game"><div class="g-main"><h4>vs Miami Alumni</h4><p>Sat Oct 24, 2026</p></div><span class="score win">W 12–8</span><div class="film-act"><button type="button" data-play="fSSWEMKC48c" data-title="Boogienights — vs Miami Alumni" data-meta="Boogienights (Miami) · Sat Oct 24, 2026 · Group play · W 12–8">Watch</button><a href="https://www.youtube.com/watch?v=fSSWEMKC48c" target="_blank" rel="noopener">YouTube ↗</a></div></div>
@@ -1526,7 +1551,7 @@ button.if-aname:hover{background:var(--gold-soft)}
     </div>
 
     <!-- Munkey Business -->
-    <div class="tourney film-panel" id="film-panel-munkey" role="tabpanel" aria-labelledby="film-tab-munkey" data-panel-group="fall2026" hidden>
+    <div class="tourney film-panel" id="film-panel-munkey">
       <div class="tourney-head"><h3>Munkey Business</h3><span class="tmeta">Nov 7–8, 2026 · Xavier · 4–1 · 5th place</span></div>
       <div class="game"><div class="g-main"><h4>vs Asbury</h4><p>Sat Nov 7 · Pool A · 9:00 AM · Field 1</p></div><span class="score win">W 12–10</span><div class="film-act"><span class="nofilm">No film yet</span></div></div>
       <div class="game"><div class="g-main"><h4>vs Holy Family</h4><p>Sat Nov 7 · Pool A · 10:45 AM · Field 1</p></div><span class="score win">W 12–10</span><div class="film-act"><span class="nofilm">No film yet</span></div></div>
@@ -1542,13 +1567,8 @@ button.if-aname:hover{background:var(--gold-soft)}
       <p>Film from before this season — Spring 2026 tournaments and the Fall 2025 Gem City Joust weekend.</p>
     </div>
 
-    <div class="tab-list tab-list-older" role="tablist" aria-label="Older film tournaments">
-      <button type="button" class="tab-btn" role="tab" id="film-tab-commonwealth" aria-controls="film-panel-commonwealth" aria-selected="true" data-tab-group="older" data-target="film-panel-commonwealth">Commonwealth Cup</button>
-      <button type="button" class="tab-btn" role="tab" id="film-tab-grandrapids" aria-controls="film-panel-grandrapids" aria-selected="false" tabindex="-1" data-tab-group="older" data-target="film-panel-grandrapids">Grand Rapids Invite</button>
-      <button type="button" class="tab-btn" role="tab" id="film-tab-gemcity" aria-controls="film-panel-gemcity" aria-selected="false" tabindex="-1" data-tab-group="older" data-target="film-panel-gemcity">Gem City Joust</button>
-    </div>
 
-    <div class="tourney film-panel" id="film-panel-commonwealth" role="tabpanel" aria-labelledby="film-tab-commonwealth" data-panel-group="older">
+    <div class="tourney film-panel" id="film-panel-commonwealth">
       <div class="tourney-head"><h3>Commonwealth Cup</h3><span class="tmeta">Feb 21–22, 2026 · Martinsville, VA · Spring 2026</span></div>
       <div class="game"><div class="g-main"><h4>vs Wake Forest</h4><p>Sat Feb 21, 2026</p></div><span class="score loss">L 10–13</span><div class="film-act"><button type="button" data-play="IcGTDPRPgPI" data-title="Commonwealth Cup — vs Wake Forest" data-meta="Commonwealth Cup · Feb 21, 2026 · L 10–13">Watch</button><a href="https://www.youtube.com/watch?v=IcGTDPRPgPI" target="_blank" rel="noopener">YouTube ↗</a></div></div>
       <div class="game"><div class="g-main"><h4>vs Harvard</h4><p>Sat Feb 21, 2026</p></div><span class="score win">W 13–12</span><div class="film-act"><button type="button" data-play="F7rq6X_qwvk" data-title="Commonwealth Cup — vs Harvard" data-meta="Commonwealth Cup · Feb 21, 2026 · W 13–12">Watch</button><a href="https://www.youtube.com/watch?v=F7rq6X_qwvk" target="_blank" rel="noopener">YouTube ↗</a></div></div>
@@ -1559,14 +1579,14 @@ button.if-aname:hover{background:var(--gold-soft)}
       <div class="game"><div class="g-main"><h4>vs UNC (B)</h4><p>Sun Feb 22, 2026</p></div><span class="score loss">L 9–13</span><div class="film-act"><button type="button" data-play="SIPhkQDe1Vg" data-title="Commonwealth Cup — vs UNC (B)" data-meta="Commonwealth Cup · Feb 22, 2026 · L 9–13">Watch</button><a href="https://www.youtube.com/watch?v=SIPhkQDe1Vg" target="_blank" rel="noopener">YouTube ↗</a></div></div>
     </div>
 
-    <div class="tourney film-panel" id="film-panel-grandrapids" role="tabpanel" aria-labelledby="film-tab-grandrapids" data-panel-group="older" hidden>
+    <div class="tourney film-panel" id="film-panel-grandrapids">
       <div class="tourney-head"><h3>Grand Rapids Invite</h3><span class="tmeta">Mar 14–15, 2026 · Spring 2026 · Opponents not labeled on the film</span></div>
       <div class="game"><div class="g-main"><h4>Game 1</h4><p>Sat Mar 14, 2026</p></div><div class="film-act"><button type="button" data-play="0jgeN_LQN4Q" data-title="Grand Rapids Invite — Game 1" data-meta="Grand Rapids Invite · Mar 14, 2026 · Opponent unknown">Watch</button><a href="https://www.youtube.com/watch?v=0jgeN_LQN4Q" target="_blank" rel="noopener">YouTube ↗</a></div></div>
       <div class="game"><div class="g-main"><h4>Game 2</h4><p>Sat Mar 14, 2026</p></div><div class="film-act"><button type="button" data-play="QXvtDlWBtSQ" data-title="Grand Rapids Invite — Game 2" data-meta="Grand Rapids Invite · Mar 14, 2026 · Opponent unknown">Watch</button><a href="https://www.youtube.com/watch?v=QXvtDlWBtSQ" target="_blank" rel="noopener">YouTube ↗</a></div></div>
       <div class="game"><div class="g-main"><h4>Game 3</h4><p>Sun Mar 15, 2026</p></div><div class="film-act"><button type="button" data-play="vbat669dOT0" data-title="Grand Rapids Invite — Game 3" data-meta="Grand Rapids Invite · Mar 15, 2026 · Opponent unknown">Watch</button><a href="https://www.youtube.com/watch?v=vbat669dOT0" target="_blank" rel="noopener">YouTube ↗</a></div></div>
     </div>
 
-    <div class="playlist-card film-panel" id="film-panel-gemcity" role="tabpanel" aria-labelledby="film-tab-gemcity" data-panel-group="older" hidden>
+    <div class="playlist-card film-panel" id="film-panel-gemcity">
       <div>
         <h3>Gem City Joust — Full Weekend Playlist</h3>
         <p>All 6 games from Gem City Joust (Dayton), Sep 2025: Toledo (Day 1), Miami (Day 1), UD, Toledo (Day 2), Swarm vs Swarm, and Miami (Day 2). No scores for these games.</p>
@@ -2007,37 +2027,6 @@ button.if-aname:hover{background:var(--gold-soft)}
       if(linkEl) linkEl.href = 'https://www.youtube.com/watch?v=' + id;
       var shell = page.querySelector('.player-shell');
       if(shell) shell.scrollIntoView({behavior:'smooth', block:'center'});
-    });
-  });
-
-  // Film tournament tabs: one tournament panel shows at a time per group.
-  function activateFilmTab(btn, focus){
-    var group = btn.getAttribute('data-tab-group');
-    var target = btn.getAttribute('data-target');
-    document.querySelectorAll('.tab-btn[data-tab-group="' + group + '"]').forEach(function(b){
-      var on = b === btn;
-      b.setAttribute('aria-selected', on ? 'true' : 'false');
-      b.tabIndex = on ? 0 : -1;
-    });
-    document.querySelectorAll('[data-panel-group="' + group + '"]').forEach(function(p){
-      p.hidden = p.id !== target;
-    });
-    if(focus) btn.focus();
-  }
-  document.querySelectorAll('.tab-btn[data-target]').forEach(function(btn){
-    btn.addEventListener('click', function(){ activateFilmTab(btn, false); });
-  });
-  document.querySelectorAll('[role="tablist"]').forEach(function(list){
-    list.addEventListener('keydown', function(e){
-      var tabs = Array.prototype.slice.call(list.querySelectorAll('.tab-btn'));
-      var idx = tabs.indexOf(document.activeElement);
-      if(idx < 0) return;
-      var next = null;
-      if(e.key === 'ArrowRight') next = tabs[(idx + 1) % tabs.length];
-      else if(e.key === 'ArrowLeft') next = tabs[(idx - 1 + tabs.length) % tabs.length];
-      else if(e.key === 'Home') next = tabs[0];
-      else if(e.key === 'End') next = tabs[tabs.length - 1];
-      if(next){ e.preventDefault(); activateFilmTab(next, true); }
     });
   });
 
@@ -2788,12 +2777,6 @@ button.if-aname:hover{background:var(--gold-soft)}
     var h=Math.floor(sec/3600), m=Math.floor((sec%3600)/60), s=sec%60;
     return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0');
   }
-  function youtubeId(url){
-    if(!url) return '';
-    var m=String(url).trim().match(/(?:youtube\.com\/(?:watch\?[^#]*v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
-    if(m) return m[1];
-    return /^[A-Za-z0-9_-]{6,}$/.test(String(url).trim()) ? String(url).trim() : '';
-  }
   function uid(){ return 'local-'+Math.random().toString(36).slice(2,10); }
 
   var sb = null;
@@ -2806,11 +2789,12 @@ button.if-aname:hover{background:var(--gold-soft)}
     startOffense:true, possession:'offense', discHolderId:null, setupStep:'line', undoStack:[],
     half:1, justHalftime:false, scoreAdj:{swarm:0,opp:0}, videoId:'8y2jyUlrAC8', rate:1,
     noteTag:'Other', noteTagFilter:'All', eventPlayerFilter:'', eventTypeFilter:'all', playerSearch:'', duplicateNotice:'',
-    view:'watch', watchView:'notes'
+    view:'watch', watchView:'notes', review:'', confirmRemovePointId:null, removingPointId:null,
+    gameCounts:{}, gameFilter:'all', gameSearch:'', logGame:null
   };
 
   function setStatus(msg,isErr){
-    ['if-status','if-stats-status','if-notes-status'].forEach(function(id){
+    ['if-status','if-stats-status','if-notes-status','if-review-status'].forEach(function(id){
       var el=$(id); if(el){ el.textContent=msg||''; el.classList.toggle('err',!!isErr); }
     });
   }
@@ -2893,18 +2877,38 @@ button.if-aname:hover{background:var(--gold-soft)}
   });
   $('if-games-toggle').addEventListener('click',function(){
     var open=$('if-library-wrap').hidden;
-    $('if-gamebar').hidden=!open;
     $('if-library-wrap').hidden=!open;
     this.setAttribute('aria-expanded',open?'true':'false');
-    if(open) $('if-gamebar').scrollIntoView({behavior:'smooth',block:'start'});
+    this.setAttribute('aria-pressed',open?'true':'false');
+    if(open){
+      renderGamePicker();
+      $('if-library-wrap').scrollIntoView({behavior:'smooth',block:'start'});
+    }
   });
-  $('if-add-game-top').addEventListener('click',function(){
-    $('if-gamebar').hidden=false;
-    $('if-add-game').open=true;
-    $('if-gamebar').scrollIntoView({behavior:'smooth',block:'start'});
-    var url=$('if-add-url'); if(url) url.focus();
+  $('if-game-search').addEventListener('input',function(){
+    state.gameSearch=this.value;
+    applyGameFilter();
   });
-
+  document.querySelectorAll('[data-game-filter]').forEach(function(b){
+    b.addEventListener('click',function(){
+      state.gameFilter=b.getAttribute('data-game-filter');
+      document.querySelectorAll('[data-game-filter]').forEach(function(x){
+        x.setAttribute('aria-pressed',x===b?'true':'false');
+      });
+      applyGameFilter();
+    });
+  });
+  /* Tapping anywhere on a film game's row loads it (the Load game
+     button and YouTube link keep their own actions). */
+  $('if-library-wrap').addEventListener('click',function(e){
+    if(e.target.closest('a,button,input')) return;
+    var row=e.target.closest('.game.loadable');
+    if(!row) return;
+    var extra=row.getAttribute('data-extra-row');
+    if(extra){ loadTrackedGame(extra); return; }
+    var btn=row.querySelector('[data-play]');
+    if(btn) btn.click();
+  });
   /* ===== Tabs: Watch (notes + stats review) / Track (stat tracking only) ===== */
   function showTab(name,watchView){
     if(name==='notes'||name==='stats'){ watchView=name; name='watch'; }
@@ -2929,8 +2933,16 @@ button.if-aname:hover{background:var(--gold-soft)}
 
   /* ===== Setup mode: line, O/D default, puller ===== */
   /* Most recent seven that started a point on O (we received) or D (we pulled). */
+  /* Points in film order — a redone point keeps its place in the
+     game even though it was tracked later. */
+  function sortedPoints(){
+    return state.points.slice().sort(function(a,b){
+      return (Number(a.start_seconds)||0)-(Number(b.start_seconds)||0)
+        || (a.point_number||0)-(b.point_number||0);
+    });
+  }
   function lastLineFor(offense){
-    var pts=state.points.slice().sort(function(a,b){return (b.point_number||0)-(a.point_number||0);});
+    var pts=sortedPoints().reverse();
     for(var i=0;i<pts.length;i++){
       var startedOnO=pts[i].starting_team==='swarm';
       var ids=state.pointPlayers[pts[i].id]||[];
@@ -2949,8 +2961,7 @@ button.if-aname:hover{background:var(--gold-soft)}
       .filter(function(id,idx,arr){return arr.indexOf(id)===idx;}).slice(0,7);
   }
   function completedPoints(){
-    return state.points.filter(function(p){return p.scoring_team;})
-      .sort(function(a,b){return (a.point_number||0)-(b.point_number||0);});
+    return sortedPoints().filter(function(p){return p.scoring_team;});
   }
   /* Smart O/D default: Swarm scored last -> D line (we pull);
      opponent scored last -> O line (we receive); first point -> O line.
@@ -3758,6 +3769,264 @@ button.if-aname:hover{background:var(--gold-soft)}
         '<div class="if-pstats">'+chips+'</div></div>';
     }).join('');
   }
+  /* ===== All Stats / Points review =====
+     Opened from the top bar in either mode. All Stats is the full
+     player line for the game; Points lists every tracked point so
+     one that was tracked wrong can be removed and redone. */
+  function oppName(){
+    if(state.game&&state.game.opponent) return state.game.opponent;
+    var el=$('if-opp-name');
+    return el&&el.textContent?el.textContent:'Opponent';
+  }
+  function pointPlays(pointId){
+    return state.events.filter(function(e){
+      return String(e.point_id)===String(pointId)&&e.event_type!=='halftime';
+    });
+  }
+  function toggleReview(kind){
+    if(state.review===kind){ closeReview(); return; }
+    state.review=kind;
+    state.confirmRemovePointId=null;
+    renderReview();
+    var box=$('if-review');
+    if(box) box.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function closeReview(){
+    state.review='';
+    state.confirmRemovePointId=null;
+    renderReview();
+  }
+  function renderReview(){
+    var box=$('if-review'); if(!box) return;
+    document.querySelectorAll('[data-review-open]').forEach(function(b){
+      b.setAttribute('aria-pressed',b.getAttribute('data-review-open')===state.review?'true':'false');
+    });
+    box.hidden=!state.review;
+    if(!state.review) return;
+    var sc=score();
+    if(state.review==='stats'){
+      $('if-review-title').textContent='All Stats';
+      $('if-review-sub').textContent='Swarm '+sc.swarm+'–'+sc.opp+' '+oppName()+' · '+
+        state.points.length+' point'+(state.points.length===1?'':'s')+' tracked · '+
+        '+/− = goals + assists + Ds − drops − throwaways.';
+      $('if-review-body').innerHTML=allStatsHtml();
+    }else{
+      $('if-review-title').textContent='Points';
+      $('if-review-sub').textContent='Swarm '+sc.swarm+'–'+sc.opp+' '+oppName()+' · '+
+        'Remove a point that needs to be redone — its plays and stats are deleted, the score recalculates, and the film cues to where it started.';
+      $('if-review-body').innerHTML=pointsHtml();
+    }
+    bindReview();
+  }
+  function allStatsHtml(){
+    var rows=computeStats().filter(function(s){
+      return s.points||s.touches||s.throws||s.ds||s.goals||s.assists||s.pulls||s.turnovers||s.defErr;
+    }).sort(function(a,b){ return (b.touches+b.throws)-(a.touches+a.throws)||b.plus-a.plus; });
+    if(!rows.length){
+      return '<p class="if-empty">No stats yet for this game. Log plays in the Track tab and every player&rsquo;s full line shows up here.</p>'+
+        '<p style="margin:12px 0 0"><button type="button" class="if-btn primary" data-review-track>Go to Track</button></p>';
+    }
+    var head='<thead><tr><th scope="col">Player</th><th scope="col" title="Points played">Pts</th>'+
+      '<th scope="col">Time</th><th scope="col" title="Plus/minus">+/−</th><th scope="col" title="Goals">G</th>'+
+      '<th scope="col" title="Assists">A</th><th scope="col" title="Ds">D</th><th scope="col">Throws</th>'+
+      '<th scope="col">Catches</th><th scope="col">Touches</th><th scope="col">Drops</th>'+
+      '<th scope="col">Throwaways</th><th scope="col" title="Turnovers">TO</th><th scope="col">Pulls</th>'+
+      '<th scope="col" title="Defensive errors">Def Err</th></tr></thead>';
+    var body=rows.map(function(s){
+      function td(label,val,cls){
+        return '<td data-label="'+label+'"'+(cls?' class="'+cls+'"':'')+'>'+esc(val)+'</td>';
+      }
+      return '<tr><td>'+esc(s.name)+'</td>'+
+        td('Points',s.points)+td('Time',fmtTime(s.seconds))+
+        td('+/-',(s.plus>0?'+':'')+s.plus,'plus')+
+        td('Goals',s.goals)+td('Assists',s.assists)+td('Ds',s.ds)+
+        td('Throws',s.throws)+td('Catches',s.catches)+td('Touches',s.touches)+
+        td('Drops',s.drops)+td('Throwaways',s.throwaways)+td('Turnovers',s.turnovers)+
+        td('Pulls',s.pulls)+td('Def Errors',s.defErr)+'</tr>';
+    }).join('');
+    return '<table class="if-allstats">'+head+'<tbody>'+body+'</tbody></table>';
+  }
+  function pointsHtml(){
+    var pts=sortedPoints();
+    if(!pts.length){
+      return '<p class="if-empty">No points tracked yet this game. Start one in the Track tab — it will show up here with its line, plays, and score, ready to remove and redo if it goes wrong.</p>'+
+        '<p style="margin:12px 0 0"><button type="button" class="if-btn primary" data-review-track>Go to Track</button></p>';
+    }
+    var s=0,o=0;
+    return '<div class="if-point-list">'+pts.map(function(pt,idx){
+      var live=!pt.scoring_team;
+      if(pt.scoring_team==='swarm') s++;
+      else if(pt.scoring_team==='opponent') o++;
+      var afterS=Math.max(0,s+state.scoreAdj.swarm);
+      var afterO=Math.max(0,o+state.scoreAdj.opp);
+      var plays=pointPlays(pt.id);
+      var line=(state.pointPlayers[pt.id]||[]).map(playerName).filter(Boolean);
+      var goalEv=plays.filter(function(e){return e.event_type==='goal';})[0];
+      var assistEv=plays.filter(function(e){return e.event_type==='assist';})[0];
+      var who=live?'In progress'
+        : pt.scoring_team==='swarm'
+          ? 'Swarm scored'+(goalEv&&playerName(goalEv.player_id)?' — '+playerName(goalEv.player_id):'')+
+            (assistEv&&playerName(assistEv.player_id)?' (assist '+playerName(assistEv.player_id)+')':'')
+          : oppName()+' scored';
+      var dur=pt.end_seconds!=null?Math.max(0,pt.end_seconds-pt.start_seconds)
+        : Math.max(0,nowSeconds()-pt.start_seconds);
+      var confirming=String(state.confirmRemovePointId)===String(pt.id);
+      var removing=String(state.removingPointId)===String(pt.id);
+      var actions=confirming
+        ? '<div class="if-confirm" role="alert"><p><b>Remove Point '+(idx+1)+'?</b> Its '+plays.length+
+          ' play'+(plays.length===1?'':'s')+' and stats are deleted and the score recalculates. This can&rsquo;t be undone — redo the point in Track.</p>'+
+          '<div class="if-row"><button type="button" class="if-btn remove" data-review-confirm="'+esc(pt.id)+'"'+(removing?' disabled':'')+'>'+
+          (removing?'Removing…':'Yes, remove point')+'</button>'+
+          '<button type="button" class="if-btn" data-review-cancel'+(removing?' disabled':'')+'>Cancel</button></div></div>'
+        : '<div class="if-point-actions">'+
+          '<button type="button" class="if-btn" data-review-watch="'+Number(pt.start_seconds||0)+'">Watch point</button>'+
+          '<button type="button" class="if-btn remove" data-review-remove="'+esc(pt.id)+'">Remove point</button></div>';
+      return '<article class="if-point-card'+(live?' live':'')+'">'+
+        '<div class="if-point-top"><h4>Point '+(idx+1)+'</h4>'+
+        '<span class="if-point-badge'+(live?' live':pt.scoring_team==='swarm'?' swarm':'')+'">'+esc(who)+'</span>'+
+        '<span class="if-point-score" title="Score after this point">Swarm '+afterS+'–'+afterO+(live?' <small>live</small>':'')+'</span></div>'+
+        '<div class="if-point-meta">'+
+        '<span>Start <b>'+fmtTime(pt.start_seconds)+'</b></span>'+
+        '<span>End <b>'+(pt.end_seconds!=null?fmtTime(pt.end_seconds):'—')+'</b></span>'+
+        '<span>Length <b>'+fmtTime(dur)+'</b></span>'+
+        '<span>Plays <b>'+plays.length+'</b></span>'+
+        '<span>Started <b>'+(pt.starting_team==='swarm'?'O line · we received':'D line · we pulled')+'</b></span>'+
+        '</div>'+
+        '<p class="if-point-line"><span>Line:</span> '+(line.length?esc(line.join(', ')):'No line saved')+'</p>'+
+        actions+'</article>';
+    }).join('')+'</div>';
+  }
+  function bindReview(){
+    var body=$('if-review-body');
+    body.querySelectorAll('[data-review-watch]').forEach(function(b){
+      b.addEventListener('click',function(){ seekToEvent(Number(b.getAttribute('data-review-watch'))); });
+    });
+    body.querySelectorAll('[data-review-remove]').forEach(function(b){
+      b.addEventListener('click',function(){
+        state.confirmRemovePointId=b.getAttribute('data-review-remove');
+        renderReview();
+      });
+    });
+    body.querySelectorAll('[data-review-cancel]').forEach(function(b){
+      b.addEventListener('click',function(){ state.confirmRemovePointId=null; renderReview(); });
+    });
+    body.querySelectorAll('[data-review-confirm]').forEach(function(b){
+      b.addEventListener('click',function(){ removePoint(b.getAttribute('data-review-confirm')); });
+    });
+    body.querySelectorAll('[data-review-track]').forEach(function(b){
+      b.addEventListener('click',function(){ closeReview(); showTab('track'); });
+    });
+  }
+  document.querySelectorAll('[data-review-open]').forEach(function(b){
+    b.addEventListener('click',function(){ toggleReview(b.getAttribute('data-review-open')); });
+  });
+  $('if-review-close').addEventListener('click',closeReview);
+
+  /* Remove one tracked point — finished or in progress — with its
+     events and line, then recalculate the score so it can be redone.
+     Notes on the point are kept (unlinked), and a halftime marker on
+     it moves to the previous point. */
+  function removePoint(pointId){
+    var pts=sortedPoints();
+    var idx=-1;
+    pts.forEach(function(p,i){ if(String(p.id)===String(pointId)) idx=i; });
+    if(idx<0) return;
+    var point=pts[idx];
+    var ctx={
+      displayNum:idx+1,
+      prevPoint:idx>0?pts[idx-1]:null,
+      wasActive:!!state.activePoint&&String(state.activePoint.id)===String(point.id),
+      wasLastCompleted:!state.activePoint&&completedPoints().length>0&&
+        String(completedPoints()[completedPoints().length-1].id)===String(point.id),
+      line:(state.pointPlayers[point.id]||[]).slice(),
+      playCount:pointPlays(point.id).length
+    };
+    function applyLocal(){
+      state.events.forEach(function(e){
+        if(String(e.point_id)===String(point.id)&&e.event_type==='halftime')
+          e.point_id=ctx.prevPoint?ctx.prevPoint.id:null;
+      });
+      state.notes.forEach(function(n){
+        if(String(n.point_id)===String(point.id)) n.point_id=null;
+      });
+      state.events=state.events.filter(function(e){return String(e.point_id)!==String(point.id);});
+      state.points=state.points.filter(function(p){return String(p.id)!==String(point.id);});
+      delete state.pointPlayers[point.id];
+      state.undoStack=[];
+      state.confirmRemovePointId=null;
+      state.removingPointId=null;
+      if(ctx.wasActive) state.activePoint=null;
+      if(ctx.wasActive||ctx.wasLastCompleted){
+        /* Same seven, same O/D, back at line selection — redo it. */
+        state.lineup=ctx.line.filter(function(id){return !!playerById(id);});
+        state.startOffense=point.starting_team==='swarm';
+        state.possession=state.startOffense?'offense':'defense';
+        state.discHolderId=null;
+        state.setupStep='line';
+        state.justHalftime=false;
+      }
+      /* Renumber in film order and restate the score after each point. */
+      var s=0,o=0;
+      sortedPoints().forEach(function(p,i){
+        p.point_number=i+1;
+        if(p.scoring_team==='swarm') s++;
+        else if(p.scoring_team==='opponent') o++;
+        p.swarm_score_after=p.scoring_team?Math.max(0,s+state.scoreAdj.swarm):null;
+        p.opponent_score_after=p.scoring_team?Math.max(0,o+state.scoreAdj.opp):null;
+      });
+      var sc=score();
+      if(state.game){ state.game.swarm_score=sc.swarm; state.game.opponent_score=sc.opp; }
+      /* Cue the film to where the point started, paused, for the redo. */
+      try{ if(ytReady&&yt&&yt.seekTo){ yt.seekTo(Math.max(0,Number(point.start_seconds)||0),true); yt.pauseVideo(); } }catch(e){}
+      renderAll();
+      setStatus('Point '+ctx.displayNum+' removed — its '+ctx.playCount+' play'+(ctx.playCount===1?' is':'s are')+
+        ' deleted and the score is now Swarm '+sc.swarm+'–'+sc.opp+'. Film is cued to '+
+        fmtTime(point.start_seconds)+', where it started'+
+        ((ctx.wasActive||ctx.wasLastCompleted)?', and the same seven are picked in Track so you can redo it.':'. Redo it in Track when you get there.'));
+      return sc;
+    }
+    if(!sb||!state.online||String(point.id).indexOf('local-')===0){ applyLocal(); return; }
+    state.removingPointId=point.id;
+    renderReview();
+    var halftimeIds=state.events.filter(function(e){
+      return String(e.point_id)===String(point.id)&&e.event_type==='halftime'&&
+        String(e.id).indexOf('local-')!==0;
+    }).map(function(e){return e.id;});
+    function must(res){ if(res&&res.error) throw res.error; return res; }
+    /* Keep notes and the halftime marker; delete the rest in
+       dependency order: events, line, then the point itself. */
+    sb.from('film_notes').update({point_id:null}).eq('point_id',point.id)
+      .then(function(){
+        if(!halftimeIds.length) return null;
+        return sb.from('events').update({point_id:ctx.prevPoint?ctx.prevPoint.id:null}).in('id',halftimeIds);
+      })
+      .then(function(){ return sb.from('events').delete().eq('point_id',point.id); })
+      .then(must)
+      .then(function(){ return sb.from('point_players').delete().eq('point_id',point.id); })
+      .then(must)
+      .then(function(){ return sb.from('points').delete().eq('id',point.id); })
+      .then(must)
+      .then(function(){
+        var sc=applyLocal();
+        var writes=sortedPoints().filter(function(p){return String(p.id).indexOf('local-')!==0;})
+          .map(function(p){
+            return sb.from('points').update({point_number:p.point_number,
+              swarm_score_after:p.swarm_score_after,opponent_score_after:p.opponent_score_after})
+              .eq('id',p.id);
+          });
+        if(state.game) writes.push(sb.from('games')
+          .update({swarm_score:sc.swarm,opponent_score:sc.opp}).eq('id',state.game.id));
+        return Promise.all(writes).then(function(results){
+          var bad=results.filter(function(r){return r&&r.error;})[0];
+          if(bad) setStatus('Point removed, but renumbering the rest did not save: '+bad.error.message,true);
+        });
+      })
+      .catch(function(err){
+        state.removingPointId=null;
+        renderReview();
+        setStatus('Could not remove that point'+(err&&err.message?': '+err.message:'.')+' Nothing was changed on screen — try again.',true);
+      });
+  }
   function eventWho(ev){
     if(ev.event_type==='halftime') return '';
     var who=playerName(ev.player_id)||(ev.team==='opponent'?'Opponent':'Swarm');
@@ -3883,30 +4152,185 @@ button.if-aname:hover{background:var(--gold-soft)}
       b.setAttribute('aria-pressed',tag===state.noteTagFilter?'true':'false');
     });
   }
-  function renderAll(){ renderScore(); renderTrackControls(); renderEvents(); renderStats(); renderNotes(); renderGameSelect(); }
-  function renderGameSelect(){
-    var cur=state.game?String(state.game.id):'';
-    var opts=state.games.map(function(g){
-      var label=[g.title||('vs '+(g.opponent||'Opponent')),g.tournament,g.game_date].filter(Boolean).join(' · ');
-      return '<option value="'+esc(g.id)+'"'+(String(g.id)===cur?' selected':'')+'>'+esc(label)+'</option>';
-    }).join('');
-    $('if-game-select').innerHTML='<option value="">— Library game above / pick a tracked game —</option>'+opts;
-    $('if-game-select-top').innerHTML='<option value="">'+(state.games.length?'Switch game…':'No tracked games yet')+'</option>'+opts;
-    var many=state.games.length>1;
-    $('if-game-prev').disabled=!many;
-    $('if-game-next').disabled=!many;
+  function renderAll(){ renderScore(); renderTrackControls(); renderEvents(); renderStats(); renderNotes(); renderGamePicker(); renderReview(); }
+
+  /* ===== Game log picker =====
+     The log below the studio is the game selection: every game by
+     tournament, with date, score, and film availability. A game with
+     a Supabase record shows its tracked status; tapping a film game
+     loads its film plus its saved stats and notes. Tracked games
+     that are not in the log are listed above it so nothing is lost. */
+  function logRows(){
+    return Array.prototype.slice.call(
+      document.querySelectorAll('#if-library-wrap .game'));
   }
-  function switchToGameId(id){
-    if(!id) return;
+  function trackedGameFor(youtubeId){
+    if(!youtubeId) return null;
+    return state.games.filter(function(g){return g.youtube_id===youtubeId;})[0]||null;
+  }
+  function trackedLabel(game){
+    if(!game) return 'Not tracked yet';
+    var c=state.gameCounts[game.id]||{};
+    var pts=state.game&&String(state.game.id)===String(game.id)?state.points.length:(c.points||0);
+    var notes=state.game&&String(state.game.id)===String(game.id)?state.notes.length:(c.notes||0);
+    if(pts) return 'Tracked · '+pts+' point'+(pts===1?'':'s')+(notes?' · '+notes+' note'+(notes===1?'':'s'):'');
+    if(notes) return 'Tracked · '+notes+' note'+(notes===1?'':'s')+' only';
+    return 'Tracked · no points yet';
+  }
+  function logEntryFromRow(row){
+    if(!row) return null;
+    var btn=row.querySelector('[data-play]');
+    var tourneyEl=row.closest('.tourney');
+    var head=tourneyEl?tourneyEl.querySelector('.tourney-head h3'):null;
+    var meta=tourneyEl?tourneyEl.querySelector('.tourney-head .tmeta'):null;
+    var squad=row.closest('.squad');
+    var squadHead=squad?squad.querySelector('.squad-head h4'):null;
+    var oppEl=row.querySelector('.g-main h4');
+    var dateEl=row.querySelector('.g-main p');
+    var scoreEl=row.querySelector('.score');
+    var months={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+    var dateText=dateEl?dateEl.textContent:'';
+    var dm=dateText.match(/(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})/);
+    var ym=(dateText+' '+(meta?meta.textContent:'')).match(/\b(20\d{2})\b/);
+    var iso=dm&&ym?ym[1]+'-'+String(months[dm[1]]).padStart(2,'0')+'-'+String(dm[2]).padStart(2,'0'):null;
+    var tournament=head?head.textContent.trim():'';
+    if(squadHead) tournament+=' — '+squadHead.textContent.trim();
+    return {
+      youtube_id:btn?btn.getAttribute('data-play'):'',
+      title:btn?btn.getAttribute('data-title'):'',
+      meta:btn?btn.getAttribute('data-meta'):'',
+      tournament:tournament,
+      opponent:oppEl?oppEl.textContent.trim().replace(/^vs\s+/,''):'',
+      game_date:iso,
+      date_label:dateText.trim(),
+      score_label:scoreEl?scoreEl.textContent.trim():''
+    };
+  }
+  function findLogEntry(youtubeId){
+    var rows=logRows();
+    for(var i=0;i<rows.length;i++){
+      var btn=rows[i].querySelector('[data-play]');
+      if(btn&&btn.getAttribute('data-play')===youtubeId) return logEntryFromRow(rows[i]);
+    }
+    return null;
+  }
+  function rowHasFilm(row){
+    return !!row.querySelector('[data-play], .film-act a');
+  }
+  function renderGamePicker(){
+    var wrap=$('if-library-wrap'); if(!wrap) return;
+    var logIds={};
+    logRows().forEach(function(row){
+      var btn=row.querySelector('[data-play]');
+      var act=row.querySelector('.film-act');
+      if(!btn||!act){ row.dataset.tracked=''; return; }
+      var yid=btn.getAttribute('data-play');
+      logIds[yid]=true;
+      var game=trackedGameFor(yid);
+      var current=yid===state.videoId;
+      row.dataset.tracked=game?'1':'';
+      row.classList.add('loadable');
+      row.classList.toggle('current',current);
+      btn.textContent=current?'Loaded':'Load game';
+      var badge=act.querySelector('.tracked-badge');
+      if(!badge){
+        badge=document.createElement('span');
+        badge.className='tracked-badge';
+        act.insertBefore(badge,act.firstChild);
+      }
+      badge.textContent=trackedLabel(game);
+      badge.classList.toggle('is-tracked',!!game);
+      var cur=act.querySelector('.current-badge');
+      if(current&&!cur){
+        cur=document.createElement('span');
+        cur.className='current-badge'; cur.textContent='Now loaded';
+        act.insertBefore(cur,act.firstChild);
+      }else if(!current&&cur){ cur.remove(); }
+    });
+    /* Tracked games with no log entry (e.g. added before the picker). */
+    var extra=state.games.filter(function(g){return !g.youtube_id||!logIds[g.youtube_id];});
+    var box=$('if-extra-tracked');
+    if(box){
+      box.innerHTML=extra.length
+        ? '<div class="if-extra-head"><h3>Also tracked</h3>'+
+          '<p>Saved in the database but not in the game log below.</p></div>'+
+          extra.map(function(g){
+            var current=state.game&&String(state.game.id)===String(g.id);
+            var label=g.title||('vs '+(g.opponent||'Opponent'));
+            var sub=[g.tournament,g.game_date,g.youtube_id?'YouTube film':'No film'].filter(Boolean).join(' · ');
+            return '<div class="game loadable'+(current?' current':'')+'" data-extra-row="'+esc(g.id)+'" data-tracked="1">'+
+              '<div class="g-main"><h4>'+esc(label)+'</h4><p>'+esc(sub)+'</p></div>'+
+              '<span class="score tbd">Tracked score '+esc(g.swarm_score||0)+'–'+esc(g.opponent_score||0)+'</span>'+
+              '<div class="film-act">'+(current?'<span class="current-badge">Now loaded</span>':'')+
+              '<span class="tracked-badge is-tracked">'+esc(trackedLabel(g))+'</span>'+
+              '<button type="button" data-extra-game="'+esc(g.id)+'">'+(current?'Loaded':'Load game')+'</button></div></div>';
+          }).join('')
+        : '';
+      box.querySelectorAll('[data-extra-game]').forEach(function(b){
+        b.addEventListener('click',function(){ loadTrackedGame(b.getAttribute('data-extra-game')); });
+      });
+    }
+    applyGameFilter();
+  }
+  function applyGameFilter(){
+    var q=state.gameSearch.trim().toLowerCase();
+    var words=q?q.split(/\s+/):[];
+    var visible=0,total=0;
+    function matches(el,film,tracked){
+      total++;
+      if(state.gameFilter==='film'&&!film) return false;
+      if(state.gameFilter==='tracked'&&!tracked) return false;
+      var text=el.textContent.toLowerCase();
+      return words.every(function(w){return text.indexOf(w)>=0;});
+    }
+    logRows().forEach(function(row){
+      var show=matches(row,rowHasFilm(row),row.dataset.tracked==='1');
+      row.hidden=!show;
+      if(show) visible++;
+    });
+    var extraBox=$('if-extra-tracked');
+    if(extraBox){
+      extraBox.querySelectorAll('[data-extra-row]').forEach(function(row){
+        var g=state.games.filter(function(x){return String(x.id)===row.getAttribute('data-extra-row');})[0];
+        var show=matches(row,!!(g&&g.youtube_id),true);
+        row.hidden=!show;
+        if(show) visible++;
+      });
+      var head=extraBox.querySelector('.if-extra-head');
+      if(head) head.hidden=!extraBox.querySelector('[data-extra-row]:not([hidden])');
+    }
+    document.querySelectorAll('#if-library-wrap .squad').forEach(function(sq){
+      sq.hidden=!sq.querySelector('.game:not([hidden])');
+    });
+    document.querySelectorAll('#if-library-wrap .tourney').forEach(function(tn){
+      tn.hidden=!tn.querySelector('.game:not([hidden])');
+    });
+    var playlist=document.querySelector('#if-library-wrap .playlist-card');
+    if(playlist){
+      var showPl=matches(playlist,true,false);
+      playlist.hidden=!showPl;
+      if(showPl) visible++;
+    }
+    var older=document.querySelector('#if-library-wrap .older-head');
+    if(older){
+      var anyOlder=['film-panel-commonwealth','film-panel-grandrapids','film-panel-gemcity']
+        .some(function(id){ var el=$(id); return el&&!el.hidden; });
+      older.hidden=!anyOlder;
+    }
+    var count=$('if-game-count');
+    if(count) count.textContent=visible===total
+      ? total+' games in the log'
+      : 'Showing '+visible+' of '+total+' games';
+  }
+  function loadTrackedGame(id){
     var g=state.games.filter(function(x){return String(x.id)===String(id);})[0];
-    if(g) selectGame(g,true).then(function(){ setStatus('Loaded '+($('if-now-title').textContent)+'.'); });
-  }
-  function stepGame(dir){
-    if(state.games.length<2) return;
-    var idx=-1;
-    state.games.forEach(function(g,i){ if(state.game&&String(g.id)===String(state.game.id)) idx=i; });
-    var next=state.games[(idx+dir+state.games.length)%state.games.length];
-    if(next) switchToGameId(next.id);
+    if(!g) return;
+    state.logGame=findLogEntry(g.youtube_id);
+    selectGame(g,true).then(function(){
+      setStatus('Loaded '+($('if-now-title').textContent)+' — '+state.points.length+
+        ' tracked point'+(state.points.length===1?'':'s')+', '+state.notes.length+
+        ' note'+(state.notes.length===1?'':'s')+'.');
+    });
   }
   function renderNotePlayers(){
     var sel=$('if-note-player');
@@ -4010,7 +4434,28 @@ button.if-aname:hover{background:var(--gold-soft)}
     return sb.from('games').select('*').order('created_at',{ascending:false}).then(function(res){
       if(res.error) throw res.error;
       state.games=res.data||[];
+      return loadGameCounts();
     });
+  }
+  /* Points/notes per game, for the picker's tracked status. A failed
+     count never blocks loading — badges just read "Tracked". */
+  function loadGameCounts(){
+    if(!sb||!state.games.length){ state.gameCounts={}; return Promise.resolve(); }
+    return Promise.all([
+      sb.from('points').select('game_id'),
+      sb.from('film_notes').select('game_id')
+    ]).then(function(results){
+      var counts={};
+      function tally(rows,key){
+        (rows||[]).forEach(function(r){
+          if(!counts[r.game_id]) counts[r.game_id]={points:0,notes:0};
+          counts[r.game_id][key]++;
+        });
+      }
+      if(!results[0].error) tally(results[0].data,'points');
+      if(!results[1].error) tally(results[1].data,'notes');
+      state.gameCounts=counts;
+    }).catch(function(){ state.gameCounts={}; });
   }
   function loadGameData(gameId){
     if(!sb||!state.online||!gameId||String(gameId).indexOf('local-')===0) return Promise.resolve();
@@ -4072,7 +4517,10 @@ button.if-aname:hover{background:var(--gold-soft)}
     loadPlayers().then(loadGames).then(function(){
       state.online=true; state.selectedPlayer=''; state.lineup=[]; setConn(); subscribeRealtime();
       setStatus('Connected. Stats and notes save to the team database and update live for everyone watching.');
-      renderNotePlayers(); initSetupForGame();
+      renderNotePlayers();
+      var existing=trackedGameFor(state.videoId);
+      if(existing) selectGame(existing,false);
+      else initSetupForGame();
     }).catch(function(err){
       failToLocal('Could not reach the team database'+(err&&err.message?' ('+err.message+')':'')+'.');
       renderNotePlayers(); initSetupForGame();
@@ -4081,13 +4529,15 @@ button.if-aname:hover{background:var(--gold-soft)}
 
   function ensureGame(){
     if(state.game) return Promise.resolve(state.game);
-    var title=$('if-now-title').textContent;
-    var opp=title.split(/— vs | - vs /)[1]||'Opponent';
-    var tourney=title.split(/ — | - /)[0]||'';
+    var log=state.logGame&&state.logGame.youtube_id===state.videoId?state.logGame:findLogEntry(state.videoId);
+    var title=log&&log.title?log.title:$('if-now-title').textContent;
+    var opp=log&&log.opponent?log.opponent:(title.split(/— vs | - vs /)[1]||'Opponent').trim();
+    var tourney=log&&log.tournament?log.tournament:(title.split(/ — | - /)[0]||'').trim();
     /* Creating/selecting the game record resets setup to defaults; keep the
        line and O/D choice the user already picked for this first point. */
     var savedLineup=state.lineup.slice(), savedOffense=state.startOffense, savedStep=state.setupStep;
-    return createGame({title:title,opponent:opp.trim(),tournament:tourney.trim(),
+    return createGame({title:title,opponent:opp,tournament:tourney,
+      game_date:log?log.game_date:null,
       youtube_id:state.videoId,youtube_url:'https://www.youtube.com/watch?v='+state.videoId})
       .then(function(game){
         if(!state.activePoint && savedLineup.length){
@@ -4117,8 +4567,9 @@ button.if-aname:hover{background:var(--gold-soft)}
   }
   function selectGame(game,loadFilm){
     state.game=game;
+    state.logGame=findLogEntry(game.youtube_id);
     state.points=[]; state.events=[]; state.notes=[]; state.pointPlayers={}; state.activePoint=null; state.discHolderId=null;
-    state.lineup=[]; state.lastLineup=[]; state.setupStep='line'; state.undoStack=[]; state.half=1; state.justHalftime=false;
+    state.lineup=[]; state.lastLineup=[]; state.setupStep='line'; state.undoStack=[]; state.half=1; state.justHalftime=false; state.confirmRemovePointId=null; state.removingPointId=null;
     state.scoreAdj={swarm:Number(game.swarm_score)||0,opp:Number(game.opponent_score)||0};
     if(loadFilm!==false&&game.youtube_id){
       loadVideo(game.youtube_id,game.title||('vs '+(game.opponent||'Opponent')),
@@ -4130,46 +4581,34 @@ button.if-aname:hover{background:var(--gold-soft)}
     return loadGameData(game.id).then(function(){ initSetupForGame(); return game; })
       .catch(function(err){ failToLocal('Could not load this game from the database.'); initSetupForGame(); return game; });
   }
-  $('if-game-select').addEventListener('change',function(){ switchToGameId(this.value); });
-  $('if-game-select-top').addEventListener('change',function(){ switchToGameId(this.value); });
-  $('if-game-prev').addEventListener('click',function(){ stepGame(-1); });
-  $('if-game-next').addEventListener('click',function(){ stepGame(1); });
-  $('if-add-form').addEventListener('submit',function(e){
-    e.preventDefault();
-    var id=youtubeId($('if-add-url').value);
-    if(!id){ setStatus('That does not look like a YouTube link. Paste the full watch link and try again.',true); return; }
-    var opp=$('if-add-opp').value.trim(), tourney=$('if-add-tourney').value.trim();
-    createGame({title:(tourney?tourney+' — ':'')+'vs '+opp,opponent:opp,tournament:tourney,
-      game_date:$('if-add-date').value||null,youtube_id:id,youtube_url:$('if-add-url').value.trim()})
-      .then(function(g){
-        loadVideo(id,g.title,[tourney,$('if-add-date').value].filter(Boolean).join(' · '));
-        $('if-add-game').open=false;
-        setStatus('Game added. Watch and take notes here, or switch to Track to log stats.');
-      })
-      .catch(function(err){ setStatus('Could not add that game'+(err&&err.message?': '+err.message:'.'),true); });
-  });
-
   function resetModeState(){
     state.game=null; state.points=[]; state.events=[]; state.notes=[];
     state.pointPlayers={}; state.activePoint=null; state.lineup=[]; state.lastLineup=[];
     state.setupStep='line'; state.undoStack=[]; state.half=1; state.justHalftime=false;
+    state.confirmRemovePointId=null; state.removingPointId=null;
     state.scoreAdj={swarm:0,opp:0}; state.possession='offense'; state.discHolderId=null;
   }
-  /* Library Watch buttons load into the studio */
+  /* Game log rows load into the studio: film plus saved stats/notes
+     when the game is already tracked, a clean slate when it is not.
+     The current Watch/Track mode is kept. */
   window.__ifLoadLibraryGame=function(id,title,meta){
-    showTab('watch','notes');
-    var opp=(title.split(/— vs | - vs /)[1]||'Opponent').trim();
-    var tourney=(title.split(/ — | - /)[0]||'').trim();
+    var log=findLogEntry(id);
+    state.logGame=log;
     loadVideo(id,title,meta);
-    $('if-opp-name').textContent=opp;
-    $('if-opp-sub').textContent=tourney||'Game library';
-    if(state.online){
-      var existing=state.games.filter(function(g){return g.youtube_id===id;})[0];
-      if(existing) selectGame(existing,false);
-      else { resetModeState(); initSetupForGame();
-        setStatus('Film loaded. Take notes here, or switch to Track to log stats.'); }
+    $('if-opp-name').textContent=log&&log.opponent?log.opponent:'Opponent';
+    $('if-opp-sub').textContent=log?[log.tournament,log.date_label,log.score_label].filter(Boolean).join(' · '):'Game log';
+    var existing=trackedGameFor(id);
+    if(existing){
+      selectGame(existing,false).then(function(){
+        setStatus('Loaded '+title+' — '+state.points.length+' tracked point'+
+          (state.points.length===1?'':'s')+', '+state.notes.length+' note'+
+          (state.notes.length===1?'':'s')+'.');
+      });
     }else{
-      resetModeState(); initSetupForGame();
+      resetModeState();
+      state.logGame=log;
+      initSetupForGame();
+      setStatus('Loaded '+title+'. Not tracked yet — take notes here, or switch to Track to log stats.');
     }
   };
 
@@ -4181,7 +4620,7 @@ button.if-aname:hover{background:var(--gold-soft)}
       return;
     }
     ensureGame().then(function(game){
-      var num=state.points.length+1;
+      var num=state.points.reduce(function(m,p){return Math.max(m,p.point_number||0);},0)+1;
       var point={id:uid(),game_id:game.id,point_number:num,start_seconds:Math.round(nowSeconds()*10)/10,
         end_seconds:null,starting_team:state.startOffense?'swarm':'opponent',scoring_team:null};
       var lineup=state.lineup.slice();
@@ -4484,6 +4923,7 @@ button.if-aname:hover{background:var(--gold-soft)}
   });
 
   state.players=localPlayers();
+  state.logGame=findLogEntry(state.videoId);
   showTab('watch','notes');
   buildNoteTagControls();
   buildEventTypeFilter();
